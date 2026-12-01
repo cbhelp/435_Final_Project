@@ -1,0 +1,9 @@
+// Config B: Auth required. Any signed-in user can list and read.
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read: if request.auth != null;
+    }
+  }
+}

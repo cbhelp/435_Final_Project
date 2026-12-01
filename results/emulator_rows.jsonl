@@ -1,0 +1,8 @@
+{"config": "A", "attacker": "anonymous", "list": "yes", "listed_dl": 1000, "guess_hits": "1000/1000", "exposed": "1000/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "A", "attacker": "signed_up", "list": "yes", "listed_dl": 1000, "guess_hits": "1000/1000", "exposed": "1000/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "B", "attacker": "anonymous", "list": "no", "listed_dl": 0, "guess_hits": "0/1000", "exposed": "0/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "B", "attacker": "signed_up", "list": "yes", "listed_dl": 1000, "guess_hits": "1000/1000", "exposed": "1000/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "C", "attacker": "anonymous", "list": "no", "listed_dl": 0, "guess_hits": "0/1000", "exposed": "0/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "C", "attacker": "signed_up", "list": "no", "listed_dl": 0, "guess_hits": "0/1000", "exposed": "0/1000", "retained": 778, "owner_ok": "yes"}
+{"config": "D", "attacker": "anonymous", "list": "no", "listed_dl": 0, "guess_hits": "0/1000", "exposed": "0/1000", "retained": 0, "owner_ok": "yes"}
+{"config": "D", "attacker": "signed_up", "list": "no", "listed_dl": 0, "guess_hits": "0/1000", "exposed": "0/1000", "retained": 0, "owner_ok": "yes"}

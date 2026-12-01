@@ -1,0 +1,9 @@
+// Config A: Legacy open. Anyone can list and read.
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if true;
+    }
+  }
+}

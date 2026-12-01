@@ -1,0 +1,12 @@
+// Config C (and D): Owner-only. Owners read only their own files; no listing.
+// Config D uses these same rules; retention is done by deleting files in the script,
+// because retention cannot be expressed as a security rule.
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /verification/{uid}/{file} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list: if false;
+    }
+  }
+}
